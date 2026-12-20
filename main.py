@@ -1,2 +1,2 @@
-import glob,re;f,=glob.glob('/input/*')
-open('/out'+f[3:-2]+'out','w').write(str(sum(map(int,re.findall('took=(\d+)ms',open(f).read())))))
+import glob,re;z,=glob.glob('/input/*')
+print(sum(map(int,re.findall('took=(\d+)ms',open(z).read()))),file=open('/out'+z[3:-2]+'out','w'))
